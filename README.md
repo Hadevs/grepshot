@@ -92,7 +92,7 @@ On the five apps that it was developed with, 117 pictures, the right file was fi
 
 Where it fails: the Ice Cubes pictures show an iPad with a sidebar, and the file with the sidebar comes first instead of the one with the content. The Thunderbird pictures show a list of mails, and nothing in them but "Inbox" is in the code. Not counted are 29 pictures that show an older version of the app, 4 without any text of the app and 6 for which the right file was not clear.
 
-When the texts in the picture are typical for no single place, grepshot says "not sure" or "not found". Given 89 pictures of other apps, it did so 87 times and was wrongly certain twice. On pictures of the right app an answer without a warning is no proof either: in 102 such answers the first file was right 70 times, and one of the first three 86 times. (Counted with Element X, Home Assistant and Ice Cubes.)
+When the texts in the picture are typical for no single place, grepshot says "not sure" or "not found". Given 89 pictures of other apps, it did so 87 times and was wrongly certain twice. On pictures of the right app an answer without a warning is no proof either: in 103 such answers the first file was right 72 times, and one of the first three 88 times. (Counted with Element X, Home Assistant and Ice Cubes.)
 
 ## What it cannot do
 
