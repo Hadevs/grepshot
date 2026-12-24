@@ -1,0 +1,30 @@
+name: The picture leads to the wrong file
+description: The most helpful report there is
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: Link to its repository, with the commit or tag if you know it
+    validations:
+      required: true
+  - type: textarea
+    id: picture
+    attributes:
+      label: Picture
+      description: Drop the screenshot here
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: The file that you expected
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What grepshot printed
+      render: text
+    validations:
+      required: true

@@ -1,0 +1,43 @@
+{
+  "name": "grepshot",
+  "version": "0.1.0",
+  "description": "Grep your code with a screenshot: give it a picture of a screen, get the file and line that draws it.",
+  "type": "module",
+  "bin": {
+    "grepshot": "bin/grepshot.js"
+  },
+  "exports": "./src/find.js",
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "test": "node --test",
+    "types": "tsc --noEmit -p ."
+  },
+  "keywords": [
+    "screenshot",
+    "grep",
+    "ocr",
+    "ios",
+    "android",
+    "flutter",
+    "react-native",
+    "swiftui",
+    "jetpack-compose",
+    "i18n",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hadevs/grepshot.git"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.0"
+  }
+}
