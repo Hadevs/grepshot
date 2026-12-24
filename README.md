@@ -62,7 +62,7 @@ The number on the left is the line, the text on the right is what stands in the 
 
 The exit code is 0 when something was found, 1 when nothing was found, 2 when something is wrong.
 
-On a Mac there is nothing to install besides Node 20: the text is read by the system itself. On Linux and Windows it needs [Tesseract](https://tesseract-ocr.github.io/tessdoc/Installation.html), and for each language besides English its language pack (`--lang deu`). Everything happens on your computer. The picture and the code are not sent anywhere.
+On a Mac there is nothing to install besides Node 20: the text is read by the system itself. On Linux and Windows it needs [Tesseract](https://tesseract-ocr.github.io/tessdoc/Installation.html), and for each language besides English its language pack (`--lang deu`). It is tested on macOS and Linux, on Windows nobody has tried it yet. Everything happens on your computer. The picture and the code are not sent anywhere.
 
 ## How it works
 

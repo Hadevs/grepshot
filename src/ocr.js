@@ -37,11 +37,12 @@ async function vision(image, lang = 'auto') {
     try {
       return JSON.parse(await run('osascript', ['-l', 'JavaScript', script, image, lang, ...extra]));
     } catch (error) {
+      if (/** @type {any} */ (error).killed) break; // no answer in five minutes
       const message = /Error: (?:Error: )?(.*?)(?: \(-?\d+\))?\s*$/.exec(/** @type {any} */ (error).stderr ?? '')?.[1];
       if (message !== 'busy') throw new Problem(`Could not read ${image}: ${message ?? /** @type {Error} */ (error).message}`);
     }
   }
-  throw new Problem('The text recognition of macOS is busy. Please try again in a minute, or add --engine tesseract.');
+  throw new Problem('The text recognition of macOS does not answer, which happens when the computer is very busy. Please try again later, or add --engine tesseract.');
 }
 
 /** @param {string} image @param {string} [lang] @returns {Promise<Page>} */

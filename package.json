@@ -1,6 +1,6 @@
 {
   "name": "grepshot",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Grep your code with a screenshot: give it a picture of a screen, get the file and line that draws it.",
   "type": "module",
   "bin": {

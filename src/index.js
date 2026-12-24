@@ -31,7 +31,7 @@ const BY_NAME = new Set(['vue', 'svelte', 'astro', 'xib', 'storyboard']);
 /** Names through which translated texts are reached: `R.string.x`, `L10n.x`, `t.x`, `context.l10n.x`. */
 const TABLE_NAME = /^(string|strings|plurals|array|l10n|loc|t|s|i18n|intl|messages|translations?|localekeys|\w*strings|\w*locali[sz]ations?|tr)$/i;
 /** `R.string.save`, `@string/save`, `L10n.Save.title`, `AppLocalizations.of(context)!.save` */
-const CHAIN = /[@+]?[A-Za-z_]\w*(?:\/\w+|(?:(?:\(\s*[\w.!]*\s*,?\s*\))?[?!]{0,2}\s*\.[A-Za-z_]\w*)*)/g;
+const CHAIN = /[@+]?[A-Za-z_]\w*(?:\/\w+|(?:(?:(?<=\.of)\(\s*[\w.!]+\s*,?\s*\))?[?!]{0,2}\s*\.[A-Za-z_]\w*)*)/g;
 const LINK = /(?:\([^()]*\))?[?!]{0,2}\s*\./;
 const NAMESPACE = /\b(?:useTranslations?|getTranslations?|useScopedI18n|withNamespaces|keyPrefix)\b[^'"`\n]{0,20}['"`]([\w.:-]+)['"`]/g;
 /** Sample data for previews and tests that lives next to the app's code. */

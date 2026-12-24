@@ -116,6 +116,14 @@ test('a list with twenty rows from one line of code is one clue', () => {
   assert.equal(answer.places.length, 3);
 });
 
+test('a key inside a call with a modifier after it', () => {
+  const app = {
+    'en.lproj/Localizable.strings': '"saveEverything" = "Save all of it";\n"dropEverything" = "Throw all of it away";',
+    'SaveView.swift': 'struct SaveView: View {\n  var body: some View {\n    Text(Localizations.saveEverything).font(.body)\n    Text(Localizations.dropEverything)\n      .font(.body)\n  }\n}',
+  };
+  assert.deepEqual(find(app, 'Save all of it', 'Throw all of it away').places.map((p) => p.line), [3, 4]);
+});
+
 test('the path in an import is no text', () => {
   const app = {
     'src/Tabs.tsx': "import Reminders from './Reminders';\nimport './Profile';\nexport const Tabs = () => <Nav a={Reminders} />;",
